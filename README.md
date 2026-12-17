@@ -1,6 +1,6 @@
 # 🚀 Moj prvi GitHub projekt
 
-Dobrodošli v mojem prvem repozitoriju. Pri tem projektu sem se spoznal z githubom in kako delajo repozitoriji.
+To je moj prvi repozitorij poleg mojga "READEME profila". Pri tem projektu sem se spoznal z githubom in kako delajo repozitoriji.
 
 ## 💡 Kaj sem se naučil:
 - Kako ustvariti github profil
